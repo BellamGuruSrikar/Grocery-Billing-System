@@ -1,0 +1,377 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Thursday's Mart Receipt</title>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <style>
+        @media print {
+            body, html {
+                width: 100%;
+                height: auto;
+                margin: 0;
+                padding: 0;
+                background: white !important;
+            }
+            
+            body * {
+                visibility: hidden;
+                display: none;
+            }
+            
+            #receipt, #receipt * {
+                visibility: visible;
+                display: block !important;
+            }
+            
+            #receipt {
+                position: absolute;
+                left: 0;
+                top: 0;
+                width: 100%;
+                height: auto;
+                margin: 0;
+                padding: 0;
+                background: white;
+                page-break-after: avoid;
+                page-break-inside: avoid;
+            }
+            
+            .receipt-container {
+                margin: 0 auto;
+                padding: 20px;
+                width: 80mm; /* Standard receipt width */
+                border: none !important;
+                box-shadow: none !important;
+                page-break-after: avoid;
+                page-break-inside: avoid;
+            }
+            
+            .back-button, .btn {
+                display: none !important;
+            }
+            
+            @page {
+                size: auto;
+                margin: 5mm 5mm 5mm 5mm;
+            }
+        }
+        body {
+            background-origin: content-box;
+            background-image: url('https://cdn.pixabay.com/photo/2023/01/21/13/40/trees-7733878_1280.jpg'); /* Replace with your image path 1='https://mdbootstrap.com/img/Photos/Others/images/76.jpg*/
+            background-size: cover; /* Covers entire screen */
+            background-position:fixed; /* Centers the image */
+            background-repeat: no-repeat; /* Prevents repetition */
+            background-attachment: fixed;
+            min-height: 100vh; /* Full viewport height */
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            font-family: 'Courier New', monospace;
+            background-color: #f8f9fa;
+            /* padding: 40px; */
+            scrollbar-width:none; /* Hide scrollbar (Firefox) */
+            -ms-overflow-style: none; /* Hide scrollbar (IE/Edge) */
+        }
+        .body::-webkit-scrollbar {
+            display: none; /* Hide scrollbar (Chrome, Safari) */
+        }
+        .container_rct{
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            overflow:hidden;
+            transition: transform 0.3s;
+            text-align: center;
+            width:auto;
+            height:auto;
+            align-items:normal;
+            background-color: rgba(255, 255, 255, 0.6); /* White with transparency */
+            backdrop-filter: blur(8px); /* Optional: adds blur to what's behind */
+            -webkit-backdrop-filter: blur(8px);
+            border-radius: 10px;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            padding: 30px 20px 10px 20px;
+            top: -100px;
+        }
+        .back-button {
+            padding: 10px;
+            font-size: 24px;
+            background-color: #088196;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            position: relative;
+            margin-left: -480px;
+            margin-top: -20px;
+        }
+
+        .back-button:hover {
+            background-color: #06697c;
+        }
+
+        .receipt-container {
+            background: #fff;
+            border: 2px solid #333;
+            padding: 20px 40px;
+            width: 500px;
+            margin-top: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.2);
+            justify-content: flex-start;
+            
+        }
+        .img_container{
+            text-align: center;
+            /* margin-top: 20px; */
+        }
+
+        .img {
+            text-align: center;
+            position: relative;
+            height: 50px;
+            width: 250px;
+            max-width: 100%;
+           
+        }
+        .border-line {
+            width: 100%; /* Set the width of the dashed line */
+            border-bottom: 2px dashed #333;
+            margin-bottom: 5px;
+            padding-bottom: 5px;
+            margin-top: -6px;
+        }
+
+        .subtitle {
+            text-align: center;
+            font-size: 24px;
+            font-weight: bold;
+            margin-bottom: 10px;
+        }
+
+        .info {
+            display: flex;
+            justify-content:space-between;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+
+        .table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 14px;
+        }
+
+        .table th, .table td {
+            border: 1px solid #333;
+            padding: 6px 8px;
+            text-align: center;
+        }
+
+        .table th {
+            background-color: #e9ecef;
+        }
+
+        .totals {
+            margin-top: 10px;
+            font-size: 14px;
+            text-align: right;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        hr {
+            border: 1px dashed #333;
+        }
+        .btn-primary{
+            padding: 10px;
+            font-size: 16px;
+            background-color: #088196;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: background-color 0.3s;
+            position: relative;
+            /* margin-right: -350px; */
+            margin-top: 10px;
+        }
+        .btn-primary:hover{
+            background-color: #06697c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container_rct">
+        <!-- <button onclick="history.back()" class="back-button">← Back</button> -->
+        <button onclick="window.location.href='/home/'" class="back-button">← Back</button>
+        <div id="receipt">
+            <div class="receipt-container">
+                <div class="img_container">
+                    <img src="{% static 'img/Yellow Orange Simple Supermarket Logo (1).jpg' %}" class="img" alt="logo">
+                </div>
+                <div class="border-line"></div> <!-- Dashed line with specified width -->
+
+                <div class="subtitle">Chittoor</div>
+
+                <div class="info">
+                    <div><strong>Name:</strong> {{ name }}</div>
+                    <div style="margin-left: 135px;"><strong>Date:</strong> {{ date }}</div><br>
+                </div>
+                <div class="info">    
+                    <div><strong>Phone:</strong> {{ phone }}</div>
+                </div>
+            
+
+                <hr>
+
+                <table class="table">
+                    <thead>
+                        <tr>
+                            <th>S.No</th>
+                            <th>Item</th>
+                            <th>Quantity</th>
+                            <th>Net Price</th>
+                            <th>Price (Rs)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        {% for item in items %}
+                        <tr>
+                            <td>{{ item.sno }}</td>
+                            <td>{{ item.name }}</td>
+                            <td>{{ item.quantity }}</td>
+                            <td>{{ item.n_pri }}</td>
+                            <td>{{ item.price }}</td>
+                        </tr>
+                        {% endfor %}
+                    </tbody>
+                </table>
+
+                <hr>
+
+                <div class="totals"><strong>Total Amount:</strong> Rs {{ totalprice }}</div>
+                <div class="totals"><strong>GST Amount:</strong> Rs {{ gst }}</div>
+                <hr>
+                <div class="totals"><strong>Final Amount:</strong> Rs {{ finalamount }}</div>
+                <hr>
+
+                <div class="footer">Thanks for visiting!</div>
+            </div>
+        </div>
+
+        <button onclick="printReceipt()" class="btn btn-primary mt-3">🖨️ Print Receipt</button>
+    </div>
+    <script>
+        function printReceipt() {
+            const receiptContent = document.getElementById('receipt').innerHTML;
+            const printWindow = window.open('', '', 'width=800,height=600');
+            
+            printWindow.document.write(`
+                <html>
+                    <head>
+                        <title>Print Receipt</title>
+                        <style>
+                            body {
+                                font-family: 'Courier New', monospace;
+                                padding: 20px;
+                                background: white;
+                            }
+                            .receipt-container {
+                                background: #fff;
+                                border: 2px solid #333;
+                                padding: 20px 40px;
+                                width: 500px;
+                                margin-top: 10px;
+                                box-shadow: 0 0 10px rgba(0,0,0,0.2);
+                                justify-content: flex-start;
+                                
+                            }
+                            .img_container{
+                                text-align: center;
+                                /* margin-top: 20px; */
+                            }
+
+                            .img {
+                                text-align: center;
+                                position: relative;
+                                height: 50px;
+                                width: 250px;
+                                max-width: 100%;
+                            
+                            }
+                            .border-line {
+                                width: 100%; /* Set the width of the dashed line */
+                                border-bottom: 2px dashed #333;
+                                margin-bottom: 5px;
+                                padding-bottom: 5px;
+                                margin-top: -6px;
+                            }
+
+                            .subtitle {
+                                text-align: center;
+                                font-size: 24px;
+                                font-weight: bold;
+                                margin-bottom: 10px;
+                            }
+
+                            .info {
+                                display: flex;
+                                justify-content:space-between;
+                                font-size: 14px;
+                                margin-bottom: 5px;
+                            }
+
+                            .table {
+                                width: 100%;
+                                border-collapse: collapse;
+                                font-size: 14px;
+                            }
+
+                            .table th, .table td {
+                                border: 1px solid #333;
+                                padding: 6px 8px;
+                                text-align: center;
+                            }
+
+                            .table th {
+                                background-color: #e9ecef;
+                            }
+
+                            .totals {
+                                margin-top: 10px;
+                                font-size: 14px;
+                                text-align: right;
+                            }
+
+                            .footer {
+                                text-align: center;
+                                margin-top: 20px;
+                                font-weight: bold;
+                            }
+
+                            hr {
+                                border: 1px dashed #333;
+                            }
+                        </style>
+                    </head>
+                    <body>${receiptContent}</body>
+                </html>
+            `);
+            
+            printWindow.document.close(); // Needed for some browsers
+            // printWindow.focus();
+            printWindow.print();
+            printWindow.close();
+        }
+    </script>
+        
+</body>
+</html>

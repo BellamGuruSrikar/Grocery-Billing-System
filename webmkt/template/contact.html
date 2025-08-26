@@ -1,0 +1,220 @@
+{% extends 'base.html'%}
+{% load static %}
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+    <!-- <link href="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/css/bootstrap.min.css" rel="stylesheet"> -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+    <style>
+      .contact-wrapper {
+        position: absolute;
+        top: 20%;
+        left:20%;
+        width: 1000px;
+        height: 560px;
+        background: white;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 5px 30px rgba(0,0,0,0.1);
+      }
+
+      .contact-info {
+        background: linear-gradient(135deg, #0062cc, #0096ff);
+        padding: 40px;
+        color: white;
+        height: 100%;
+      }
+
+      .contact-item {
+        display: flex;
+        align-items: center;
+        margin-bottom: 25px;
+        transition: all 0.3s ease;
+      }
+
+      .contact-item:hover {
+        transform: translateX(10px);
+      }
+
+      .contact-icon {
+        width: 40px;
+        height: 40px;
+        background: rgba(255,255,255,0.2);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 15px;
+      }
+
+      .social-links {
+        margin-top: 30px;
+      }
+
+      .social-icon {
+        width: 45px;
+        height: 45px;
+        background: rgba(255,255,255,0.2);
+        border-radius: 50%;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        margin-right: 10px;
+        transition: all 0.3s ease;
+        border: 2px solid white;
+      }
+
+      .social-icon:hover {
+        background: white;
+        color: #0062cc;
+        border-color: #0062cc;
+        transform: translateY(-3px);
+      }
+
+      .contact-form {
+        padding: 40px;
+      }
+
+      .form-control {
+        width: 100%;
+        border-radius: 10px;
+        padding: 12px 15px;
+        border: 2px solid #eee;
+        transition: all 0.3s ease;
+      }
+
+      .form-control:focus {
+        border-color: #0062cc;
+        box-shadow: none;
+      }
+
+      .form-label {
+        display: block;
+        font-weight: bold;
+        margin-bottom: 8px;
+      }
+
+      .btn-submit {
+        margin-top: -2%;
+        background: linear-gradient(135deg, #0062cc, #0096ff);
+        border: none;
+        padding: 12px 30px;
+        border-radius: 10px;
+        transition: all 0.3s ease;
+      }
+
+      .btn-submit:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(0,98,204,0.3);
+      }
+
+      /* .map-container {
+        height: 200px;
+        border-radius: 10px;
+        overflow: hidden;
+        margin-top: 20px;
+      }  */
+      </style>
+
+{% endblock %}
+{% block content %}
+      
+
+<!-- <div class="bg-light"> -->
+  <div style="padding: 3rem; display: flex; justify-content: center;">
+    <div style="width: 100%; max-width: 1000px;">
+        <div class="contact-wrapper">
+          <div style="display: flex; flex-wrap: wrap;">
+            <div style="flex: 0 0 40%; padding-right: 20px;">
+              <div class="contact-info">
+                <h3 style="margin-bottom: 1.5rem; font-size: 1.7rem;">Get in touch</h3>
+                <p style="margin-bottom: 1.5rem; font-size: 1.25rem;">We'd love to hear from you. Please fill out the form or contact us using the information below.</p>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="fas fa-map-marker-alt"></i>
+                  </div>
+                  <div>
+                    <h4 style="margin-bottom: 0;font-weight: bold;font-size: 1.45rem;">Address</h4>
+                    <p style="margin-bottom: 0;font-size: 1.25rem;">123 Business Avenue, Chittoor District<br>Andhra Pradesh, 517001</p>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="fas fa-phone"></i>
+                  </div>
+                  <div>
+                    <h4 style="margin-bottom: 0; font-weight: bold;font-size: 1.45rem;">Phone</h4>
+                    <p style="margin-bottom: 0;font-size: 1.25rem;">+91 (888)123-4567</p>
+                  </div>
+                </div>
+
+                <div class="contact-item">
+                  <div class="contact-icon">
+                    <i class="fas fa-envelope"></i>
+                  </div>
+                  <div>
+                    <h4 style="margin-bottom: 0; font-weight: bold;font-size: 1.45rem;">Email</h4>
+                    <p style="margin-bottom: 0;font-size: 1.25rem;">contact@ThrusdaysMart.com</p>
+                  </div>
+                </div>
+
+                <div class="social-links">
+                  <h4 style="margin-bottom: 1rem; font-weight: bold;font-size: 1.45rem;">Follow Us</h4>
+                  <a href="#" class="social-icon"><i class="fab fa-facebook-f"></i></a>
+                  <a href="#" class="social-icon"><i class="fab fa-twitter"></i></a>
+                  <a href="#" class="social-icon"><i class="fab fa-linkedin-in"></i></a>
+                  <a href="#" class="social-icon"><i class="fab fa-instagram"></i></a>
+                </div>
+              </div>
+            </div>
+            
+            <div style="flex: 0 0 60%;">
+              <div class="contact-form">
+                <h3 style="margin-bottom: 1.5rem; font-size: 1.75rem;">Send us a message</h3>
+                <form method="post" action="{% url 'contact' %}">
+                  {% csrf_token %}
+                  <div style="display: flex; flex-wrap: wrap; justify-content: space-between;">
+                    <div style="flex: 0 0 48%; margin-bottom: 1rem;">
+                      <label class="form-label">First Name</label>
+                      <input type="text" name="first_name"  class="form-control" placeholder="First Name">
+                    </div>
+                    <div style="flex: 0 0 48%; margin-bottom: 1rem;">
+                      <label class="form-label">Last Name</label>
+                      <input type="text" name="last_name"  class="form-control" placeholder="Last Name">
+                    </div>
+                  </div>
+                  
+                  <div style="margin-bottom: 1rem;">
+                    <label class="form-label">Email</label>
+                    <input type="email" name="email" class="form-control" placeholder="Customer@example.com">
+                  </div>
+                  
+                  <div style="margin-bottom: 1rem;">
+                    <label class="form-label">Subject</label>
+                    <input type="text" name="subject" class="form-control" placeholder="How can we help?">
+                  </div>
+                  
+                  <div style="margin-bottom: 1.5rem;">
+                    <label class="form-label">Message</label>
+                    <textarea name="message" class="form-control" rows="5" placeholder="Your message here..."></textarea>
+                  </div>
+                  
+                  <button type="submit" class="btn btn-submit text-white">Send Message</button>
+                </form>
+
+                <!-- <div class="map-container mt-4">
+                  <img src="/api/placeholder/800/200" alt="Map" style="width: 100%; height: 100%; object-fit: cover;">
+                </div> -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/bootstrap/5.3.2/js/bootstrap.bundle.min.js"></script>
+<!-- </div> -->
+    
+    
+{% endblock content %}

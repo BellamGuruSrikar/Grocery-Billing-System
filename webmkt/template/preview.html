@@ -1,0 +1,445 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{% static 'css/home.css' %}">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+
+        *{
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        .table_container {
+            position: fixed;
+            height: auto;
+            max-height: 550px; 
+            width: auto;
+            top: 270px;
+            overflow:hidden;
+            transition: transform 0.3s;
+            align-items:normal;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            margin-top: -100px;
+            padding: 20px;
+            background: #f8fafc;
+            border-radius: 12px;
+            box-shadow: 0 8px 32px 0 rgba(31, 38, 135, 0.37);
+            background-color: rgba(255, 255, 255, 0.6); /* White with transparency */
+            backdrop-filter: blur(8px); /* Optional: adds blur to what's behind */
+            -webkit-backdrop-filter: blur(8px);
+            flex: 0 0 auto;
+            scroll-snap-align: start;
+
+        }
+        .scrollable-cart {
+            max-height: 420px; /* You can adjust this height */
+            overflow-y: auto;
+            margin-top: 10px;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            background-color: white;
+            scrollbar-width:none; /* Hide scrollbar (Firefox) */
+            -ms-overflow-style: none; /* Hide scrollbar (IE/Edge) */
+        }
+
+        .cart-table {
+            width: 600px;
+            border-collapse: collapse;
+            margin-top: 20px;
+            background-color: #f9f9f9;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            overflow: hidden;
+            text-align: left;
+        }
+
+        .cart-table th, .cart-table td {
+            padding: 15px 20px;
+            text-align: left;
+            border-bottom: 2px solid #e2e8f0;
+            font-size: 18px;
+        }
+
+        .cart-table th {
+            background-color: #f1f5f9;
+            color: #1e293b;
+            font-weight: bold;
+        }
+
+        .cart-table tr:hover {
+            background-color: #f1f1f1;
+        }
+
+        .Act_con{
+            display: flex;
+            width: 191px;
+            /* gap: 2px; */
+        }
+        .delete-btn {
+            background-color: #ef4444;
+            color: white;
+            border: none;
+            padding: 6px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .delete-btn:hover {
+            background-color: #dc2626;
+        }
+
+        .next_btnc{
+            text-align: right;
+            margin-bottom: -10px;
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            justify-content: space-between;
+        }
+
+        .total-items-text {
+            font-size: 28px;
+            font-weight: bold;
+            margin-left: 10px;
+            text-align: center;
+        }
+
+        .total-items-box {
+            display: inline-block;
+            width: 75px;
+            background-color: #e0e0e0;
+            padding: 5px 10px;
+            border-radius: 6px;
+            font-weight: bold;
+            color: #333;
+            margin-left: 5px;
+            border: 1px solid #bbb;
+        }
+        .next-btn{
+            position: relative;
+            background-color: #1e272e;
+            color: #4bcffa;
+            border: none;
+            padding: 10px 10px;
+            font-size: 20px;
+            text-transform: uppercase;
+            cursor: pointer;
+            border-radius: 8px;
+            letter-spacing: 2px;
+            font-weight: bold;
+            transition: box-shadow 0.3s ease-in-out,
+                        transfrom 0.2s ease-in-out;
+            margin-top: 8px;
+        }
+
+        .next-btn:hover {
+            box-shadow: 0 0 0 #485460, 0 0 5px #485460, 0 0 8px #485460 ;
+            transform: scale(1.05);
+        }
+        
+        .modal {
+            position: fixed;
+            z-index: 9999;
+            left: 0; top: 0;
+            width: 100%; height: 100%;
+            background-color: rgba(0,0,0,1);
+            background-color: #a5b1c2a4;
+            overflow: auto;
+            display: none;
+            /* display: flex; */
+            justify-content: center; align-items: center;
+            transition: opacity 0.3s ease, visibility 0.3s ease;
+        }
+
+        .modal-content {
+            position: relative;
+            background-color: #1e272e;
+            padding: 30px 20px;
+            text-align: center;
+            border-radius: 12px;
+            max-width: 400px;
+            width: 90%;
+            box-shadow: 15px 30px 30px rgba(0, 0, 0, 0.5);
+            margin: 14% auto;
+            animation: fadeIn 0.7s ease-in-out;
+            transition: all 0.3s ease;
+        }
+        .header{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #4bcffa;
+            margin-bottom: 20px;
+
+        }
+        .content{
+            color: #ddd;
+        }
+        .modal-buttons {
+            margin-top: 25px;
+            display: flex;
+            justify-content: space-around;
+        }
+
+        .modal-btn {
+            padding: 10px 20px;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            background: #ddd;
+            font-weight: bold;
+            box-shadow: 0 8px 32px 0 rgba(17, 18, 26, 0.37);
+        }
+        .modal-btn:hover{
+            background-color: #4a4a4a53;
+            color: white;
+
+        }
+
+        .modal-btn.primary {
+            background: #088196;
+            color: white;
+        }
+        .modal-btn.primary:hover{
+            background-color: #066b7a;
+        }
+        .close {
+            position: absolute;
+            background-color: transparent;
+            border: none;
+            top: 3px; right: 10px;
+            font-size: 30px;
+            cursor: pointer;
+            color: #f00;
+            z-index: 10000;
+        }
+        .close:hover{ 
+            color: #ddd;
+        }
+
+        .hidden {
+            display: none;
+        }
+
+        @keyframes fadeIn {
+        from { opacity: 0;transform: translateY(-100%) scale(0.8);}
+        to { opacity: 1; transform: translateY(0) scale(1);}
+        }
+        .toast {
+            position: fixed;
+            top: 100px;
+            right: 240px;
+            background-color: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(8px); /* Optional: adds blur to what's behind */
+            -webkit-backdrop-filter: blur(8px);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            color: red ;
+            padding: 14px 20px;
+            border-radius: 10px;
+            font-weight: bold;
+            font-size: 16px;
+            box-shadow:  0 8px 32px 0 rgba(17, 18, 26, 0.37);
+            z-index: 10000;
+            animation: fadeSlideIn 0.5s ease forwards;
+        }
+
+
+        @keyframes fadeSlideIn {
+            from {
+                opacity: 0;
+                transform: translateY(0);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(40px);
+            }
+}
+
+    
+
+
+    </style>
+{% endblock %}
+
+{% block content %}
+<div class="table_container">
+    <h2>Your Shopping Cart</h2>
+    <div class="scrollable-cart">
+        <table class="cart-table">
+            <thead>
+                <tr>
+                    <th>S.No</th>
+                    <th>Product Name</th>
+                    <th>Quantity</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="cart-body">
+                {% for item in cart_items %}
+                <tr>
+                    <td>{{ forloop.counter }}</td>
+                    <td>{{ item.product.name }}</td>
+                    <td id="qty-col-{{ item.id }}">{{ item.quantity }} {{ item.unit }}</td>
+                    <td id="action-col-{{ item.id }}" class="Act_con">
+                        <button type="button" class="delete-btn" onclick="enableEdit(this, {{ item.id }}, {{ item.quantity }}, '{{ item.unit }}')"
+                            style="background-color: #0abde3; margin-right: 5px;">
+                            Edit <i class="fas fa-edit"></i>
+                        </button>
+                        <form method="post" action="{% url 'remove_from_cart' item.id %}">
+                            {% csrf_token %}
+                            <button type="submit" class="delete-btn"> Delete
+                                <i class="fas fa-trash-alt"></i></button>
+                        </form>
+                    </td>
+                </tr>
+                {% empty %}
+                <tr>
+                    <td colspan="4">Your cart is empty.</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+            <!-- {% if cart_items %}
+                <tfoot>
+                    <tr>
+                        <td colspan="3"><strong>Total Items</strong></td>
+                        <td colspan="3">{{ cart_items|length }}</td>
+                    </tr>
+                </tfoot>
+            {% endif %} -->
+        </table>
+        <form id="editForm" method="post" action="{% url 'edit_cart_item' %}" style="display:none;">
+            {% csrf_token %}
+            <input type="hidden" name="item_id" id="editItemId">
+            <input type="hidden" name="quantity" id="editQuantity">
+        </form>
+        
+    </div>
+    <div class="next_btnc">
+        <span class="total-items-text">Total Items: 
+            <span class="total-items-box">{{ cart_items|length }}</span>
+        </span>  
+        <form id="nextForm" onsubmit="handleNext(event)">
+            <button onclick="showModal()" class="next-btn">
+                Next <i class="fas fa-arrow-right"></i>
+            </button>
+        </form>
+    </div>
+</div>
+<div id="shopModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">&times;</span>
+        <div class="header">
+            <h2>Ready to proceed?</h2>
+        </div>
+        <div class="content">
+            <p>Would you like to Continue shopping or generate your bill for your cart?</p>
+            <div class="modal-buttons">
+                <button onclick="continueShopping()" class="modal-btn">🛒 Continue</button>
+                <button onclick="generateBill()" class="modal-btn primary">Generate🧾</button>
+            </div>
+        </div>
+    </div>
+</div>
+<div id="toast" class="toast hidden">*⚠️ Your cart is empty!</div>
+
+
+
+<script>
+    function showModal() {
+        const cartLength = {{ cart_items|length }};
+        if (cartLength === 0) {
+            showToast();
+            return;
+        }
+        document.getElementById('shopModal').style.display = "block";
+    }
+
+    function closeModal() {
+        document.getElementById('shopModal').style.display = "none";
+    }
+    // Optional: close modal when clicking outside of it
+    window.onclick = function(event) {
+        const modal = document.getElementById("shopModal");
+        if (event.target == modal) {
+            closeModal();
+        }
+    }
+
+    function continueShopping() {
+    closeModal();
+    window.location.href = "{% url 'home' %}";  // or any route to go back to shopping
+    }
+    // generatebill
+    function generateBill() {
+      closeModal();
+      window.location.href = "{% url 'generate_bill' %}"; // replace with your billing URL name
+    } 
+
+    document.getElementById('nextForm').addEventListener('submit', function(event) {
+        event.preventDefault();
+        showModal();
+    });
+
+    function showToast() {
+        const toast = document.getElementById("toast");
+        // toast.textContent = message;
+        toast.classList.remove("hidden");
+
+        setTimeout(() => {
+            toast.classList.add("hidden");
+        }, 3000);
+    }
+    function enableEdit(button, itemId, currentQty,unit) {
+    // Replace the cell content with + and - buttons and an input
+    const qtyCol = document.getElementById(`qty-col-${itemId}`);
+    qtyCol.innerHTML = `
+        <div style="display:flex; align-items:center; gap:10px;">
+            <button class="delete-btn" style="background:#10ac84;" onclick="changeQty(-1, ${itemId})">-</button>
+            <input type="number" id="qty-input-${itemId}" value="${currentQty}" min="1"
+                style="width: 60px; text-align: center; border-radius: 5px; border: 1px solid #ccc;">
+            <button class="delete-btn" style="background:#10ac84;" onclick="changeQty(1, ${itemId})">+</button>
+        </div>
+    `;
+
+    // Replace Action Column with Save Button
+    const actionCol = document.getElementById(`action-col-${itemId}`);
+    actionCol.innerHTML = `
+        <button class="delete-btn" style="background:#1e90ff;" onclick="submitEdit(${itemId}, '${unit}')">Save</button>
+    `;
+}
+
+
+function changeQty(change, itemId) {
+    const input = document.getElementById(`qty-input-${itemId}`);
+    let qty = parseInt(input.value);
+    if (!isNaN(qty)) {
+        qty += change;
+        if (qty < 1) qty = 1;  // Prevent quantity less than 1
+        input.value = qty;
+    }
+}
+
+function submitEdit(itemId, unit) {
+    const newQty = document.getElementById(`qty-input-${itemId}`).value;
+
+    document.getElementById('editItemId').value = itemId;
+    document.getElementById('editQuantity').value = newQty;
+
+    document.getElementById('editForm').submit();  // Django will reload with updated values
+}
+
+
+
+</script>
+  
+
+
+
+
+{% endblock content  %}
+ <!-- action="{% url 'next_step' %}" method="get" -->
+ 
