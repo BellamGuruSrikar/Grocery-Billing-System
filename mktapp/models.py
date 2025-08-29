@@ -9,7 +9,7 @@ from django.contrib.auth.models import User  # <-- add this line
 
 class Useradd(models.Model):
     user = models.OneToOneField(User, on_delete=models.CASCADE)
-    Phonenumber=models.IntegerField(unique=True)
+    Phonenumber=models.CharField(max_length=15)
     
     def __str__(self):
         return f"{self.user.username} ({self.Phonenumber})"

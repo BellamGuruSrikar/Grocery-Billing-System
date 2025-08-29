@@ -1,0 +1,2172 @@
+[
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "admin",
+    "model": "logentry"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "auth",
+    "model": "permission"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "auth",
+    "model": "group"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "auth",
+    "model": "user"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "contenttypes",
+    "model": "contenttype"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "sessions",
+    "model": "session"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "mktapp",
+    "model": "useradd"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "mktapp",
+    "model": "category"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "mktapp",
+    "model": "product"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "mktapp",
+    "model": "contact"
+  }
+},
+{
+  "model": "contenttypes.contenttype",
+  "fields": {
+    "app_label": "mktapp",
+    "model": "cartitem"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "9wdoxpldbb7aguzfe7f6zh5e0w4mo5sa",
+  "fields": {
+    "session_data": ".eJxVjMsOwiAQRf-FtSFAeQwu3fsNZIBBqgaS0q6M_65NutDtPefcFwu4rTVsg5YwZ3Zmip1-t4jpQW0H-Y7t1nnqbV3myHeFH3Twa8_0vBzu30HFUb81aCPUpChhnNDDhEUbclIqATEReOnBWZBeOxLKk4hUFFqTwLjibUH2_gDGeTdb:1uELc8:MWRJQPTcQYXIpUgp2HAxZUPw-fmO3bUw6PbzAWSeXV4",
+    "expire_date": "2025-05-26T05:22:08.632Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "e3au26d6mc32gsf46jpixi9jfaeqkk55",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQRP-FsyHtVrrg0bvfQHZZkKqhSWlPxn-XJj3oJHOZNzNv5Wlbs99qXPwk6qJAnX4zpvCMZQfyoHKfdZjLukys94o-aNW3WeLrenT_DjLV3NaWkTD1AJ1wGtGdkQfXmRh6dM1ptCkEYyCJIYTgmmBAEknWgGNWny_gEzf5:1uqYjk:7OJswS9Kf5wdyehj-Yufp_3T_rDdIEIJlbKaO4JUbF4",
+    "expire_date": "2025-09-08T15:03:56.632Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "nmyztqlxxz81xnvfndymawnz1mncpxvh",
+  "fields": {
+    "session_data": ".eJxVjDkOwjAUBe_iGll4iRdK-pzBsv-CA8iR4qRC3B0ipYD2zcx7iZS3taat05ImFBcxiNPvVjI8qO0A77ndZglzW5epyF2RB-1ynJGe18P9O6i5129tY-QByaGCYK0CKtl5DwxeqQLEIXLRzoQYtCf0FlVgjIb1WRkdjBbvD_1kN_Y:1um9MH:M--vxqVsdlPZZzNXsYB7itxhAUohcJtrZQyIQl5tDO0",
+    "expire_date": "2025-08-27T11:09:29.182Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "tmjznvdut00u8vc9myu5urd9cyucegbj",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQRP-FsyHtVrrg0bvfQHZZkKqhSWlPxn-XJj3oJHOZNzNv5Wlbs99qXPwk6qJAnX4zpvCMZQfyoHKfdZjLukys94o-aNW3WeLrenT_DjLV3NaWkTD1AJ1wGtGdkQfXmRh6dM1ptCkEYyCJIYTgmmBAEknWgGNWny_gEzf5:1urbHY:tRpL-zDudEpau4U8cXunOR6nOvkqY315cq0q7MdAIqs",
+    "expire_date": "2025-09-11T11:59:08.191Z"
+  }
+},
+{
+  "model": "sessions.session",
+  "pk": "ujn247lg9kxxksmklczonqja33h413sy",
+  "fields": {
+    "session_data": ".eJxVjMEOwiAQRP-FsyHtVrrg0bvfQHZZkKqhSWlPxn-XJj3oJHOZNzNv5Wlbs99qXPwk6qJAnX4zpvCMZQfyoHKfdZjLukys94o-aNW3WeLrenT_DjLV3NaWkTD1AJ1wGtGdkQfXmRh6dM1ptCkEYyCJIYTgmmBAEknWgGNWny_gEzf5:1urZ3U:aP4cg9J0lLpTHOjAR8XQfgh6IoAUlWDl38s_WYPueMc",
+    "expire_date": "2025-09-11T09:36:28.257Z"
+  }
+},
+{
+  "model": "mktapp.category",
+  "pk": 1,
+  "fields": {
+    "name": "Fruits & Vegetables"
+  }
+},
+{
+  "model": "mktapp.category",
+  "pk": 2,
+  "fields": {
+    "name": "Dairy & Beverages"
+  }
+},
+{
+  "model": "mktapp.category",
+  "pk": 3,
+  "fields": {
+    "name": "Sugar & Salt"
+  }
+},
+{
+  "model": "mktapp.category",
+  "pk": 4,
+  "fields": {
+    "name": "Grains & Staples"
+  }
+},
+{
+  "model": "mktapp.category",
+  "pk": 5,
+  "fields": {
+    "name": "Other Essentials"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 1,
+  "fields": {
+    "category": 1,
+    "name": "Potatoes",
+    "description": "All-Purpose Cooking Potatoes.",
+    "product_type": "unpacked",
+    "price": "35.00",
+    "d_unit": "kg",
+    "image_url": "https://www.jiomart.com/images/product/original/590003516/potato-1-kg-product-images-o590003516-p590003516-0-202408070949.jpg?im=Resize=(420,420)"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 2,
+  "fields": {
+    "category": 1,
+    "name": "Onions",
+    "description": "Bold, Flavorful Red Onions",
+    "product_type": "unpacked",
+    "price": "50.00",
+    "d_unit": "kg",
+    "image_url": "https://www.punekarnews.in/wp-content/uploads/2024/10/Onion.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 3,
+  "fields": {
+    "category": 1,
+    "name": "Tomatoes",
+    "description": "Juicy Red Tomatoes.",
+    "product_type": "unpacked",
+    "price": "52.00",
+    "d_unit": "kg",
+    "image_url": "https://www.jiomart.com/images/product/original/590003517/tomato-1-kg-product-images-o590003517-p590003517-0-202408091800.jpg?im=Resize=(420,420)"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 4,
+  "fields": {
+    "category": 1,
+    "name": "Bananas",
+    "description": "Fresh and Organic Bananas",
+    "product_type": "unpacked",
+    "price": "40.00",
+    "d_unit": "kg",
+    "image_url": "https://nutritionsource.hsph.harvard.edu/wp-content/uploads/2018/08/bananas-1354785_1920-1024x683.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 5,
+  "fields": {
+    "category": 1,
+    "name": "Apples",
+    "description": "Fresh Sweet Apples",
+    "product_type": "unpacked",
+    "price": "200.00",
+    "d_unit": "kg",
+    "image_url": "https://images.everydayhealth.com/images/diet-nutrition/apples-101-about-1440x810.jpg?sfvrsn=f86f2644_5"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 6,
+  "fields": {
+    "category": 2,
+    "name": "Milk",
+    "description": "Fresh Full Cream Milk from Local Farms.",
+    "product_type": "packed",
+    "price": "60.00",
+    "d_unit": "liter",
+    "image_url": "https://media.istockphoto.com/id/528296022/photo/milk-carton-with-clipping-path.jpg?s=612x612&w=0&k=20&c=_mXTpPSuXaWBDB0bLYSYnREINUCTygMybgMn2Xtibs4="
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 7,
+  "fields": {
+    "category": 2,
+    "name": "Curd",
+    "description": "Thick and Fresh Curd.",
+    "product_type": "packed",
+    "price": "120.00",
+    "d_unit": "liter",
+    "image_url": "https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=70,metadata=none,w=900/app/images/products/sliding_image/56321a.jpg?ts=1682603119"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 8,
+  "fields": {
+    "category": 2,
+    "name": "Cheese",
+    "description": "Smooth Cheese for Snacking.",
+    "product_type": "packed",
+    "price": "650.00",
+    "d_unit": "kg",
+    "image_url": "https://m.media-amazon.com/images/I/71JIA49IdYL._SX679_.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 9,
+  "fields": {
+    "category": 2,
+    "name": "Amul Ghee",
+    "description": "Aromatic, Pure Cow Ghee.",
+    "product_type": "packed",
+    "price": "582.00",
+    "d_unit": "liter",
+    "image_url": "https://static.wixstatic.com/media/6116de_ab3392b8596c462fb92cbd2c4f37bb07~mv2.jpg/v1/fill/w_325,h_235,al_c,lg_1,q_80,enc_avif,quality_auto/6116de_ab3392b8596c462fb92cbd2c4f37bb07~mv2.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 10,
+  "fields": {
+    "category": 2,
+    "name": "Paneer",
+    "description": "Fresh Paneer for Rich Dishes.",
+    "product_type": "packed",
+    "price": "410.00",
+    "d_unit": "kg",
+    "image_url": "https://t4.ftcdn.net/jpg/06/32/64/95/360_F_632649552_4Gi6jOlnbDllG1qyjKo53lzdFDJNDfhq.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 11,
+  "fields": {
+    "category": 3,
+    "name": "White Label Sugar",
+    "description": "Clean and Refined White Sugar.",
+    "product_type": "packed",
+    "price": "70.00",
+    "d_unit": "kg",
+    "image_url": "https://5.imimg.com/data5/SELLER/Default/2021/12/VM/BY/EC/7416794/white-label-sugar-500x500.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 12,
+  "fields": {
+    "category": 3,
+    "name": "Tata Table Salt",
+    "description": "Pure Iodized Table Salt.",
+    "product_type": "packed",
+    "price": "78.00",
+    "d_unit": "kg",
+    "image_url": "https://m.media-amazon.com/images/I/614mm2hYHyL._SL1000_.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 13,
+  "fields": {
+    "category": 3,
+    "name": "Tata Rock Salt",
+    "description": "Natural Mineral-Rich Rock Salt.",
+    "product_type": "packed",
+    "price": "160.00",
+    "d_unit": "kg",
+    "image_url": "https://5.imimg.com/data5/SELLER/Default/2023/8/332783974/NK/LW/JC/181547501/tata-salt-rock-salt-1000x1000.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 14,
+  "fields": {
+    "category": 4,
+    "name": "India Gate Basmati Rice Dubar",
+    "description": "Fine Basmati for Special Meals.",
+    "product_type": "packed",
+    "price": "270.00",
+    "d_unit": "kg",
+    "image_url": "https://m.media-amazon.com/images/I/71xzem62FaL._SL1500_.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 15,
+  "fields": {
+    "category": 4,
+    "name": "Daawat Rozana Gold Basmati Rice",
+    "description": "Everyday Premium Basmati Rice.",
+    "product_type": "packed",
+    "price": "330.00",
+    "d_unit": "kg",
+    "image_url": "https://m.media-amazon.com/images/I/61GXbTd0zrL._SL1000_.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 16,
+  "fields": {
+    "category": 4,
+    "name": "Good Life Boiled Kolam Rice",
+    "description": "Light Rice for Daily Meals.",
+    "product_type": "packed",
+    "price": "90.00",
+    "d_unit": "kg",
+    "image_url": "https://www.jiomart.com/images/product/original/493073250/good-life-classic-kolam-rice-10-kg-product-images-o493073250-p597718109-0-202301192152.jpg?im=Resize=(420,420)"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 17,
+  "fields": {
+    "category": 4,
+    "name": "Aashirvaad Whole Wheat Atta",
+    "description": "Soft Chapatis with Whole Wheat.",
+    "product_type": "packed",
+    "price": "65.00",
+    "d_unit": "kg",
+    "image_url": "https://www.bbassets.com/media/uploads/p/l/30006887_9-aashirvaad-atta-whole-wheat.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 18,
+  "fields": {
+    "category": 4,
+    "name": "Aashirvaad Atta with Multigrains",
+    "description": "Nutritious Multigrain Wheat Flour.",
+    "product_type": "packed",
+    "price": "70.00",
+    "d_unit": "kg",
+    "image_url": "https://m.media-amazon.com/images/I/91-8-433yyL._SL1500_.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 19,
+  "fields": {
+    "category": 5,
+    "name": "Fortune Rice Bran Health Oil",
+    "description": "Heart-Healthy Rice Bran Oil.",
+    "product_type": "packed",
+    "price": "168.00",
+    "d_unit": "kg",
+    "image_url": "https://m.media-amazon.com/images/I/710KPszJwvL._SL1500_.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 20,
+  "fields": {
+    "category": 5,
+    "name": "BRU Green Label Filter Coffee Powder",
+    "description": "For Strong and Rich Filter Coffee.",
+    "product_type": "packed",
+    "price": "345.00",
+    "d_unit": "500grams",
+    "image_url": "https://m.media-amazon.com/images/I/61FlCfSqpzS._SL1000_.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 21,
+  "fields": {
+    "category": 5,
+    "name": "Red Label Brooke Bond Natural Care Tea",
+    "description": "Tea with Natural Herbal Goodness.",
+    "product_type": "packed",
+    "price": "60.00",
+    "d_unit": "100grams",
+    "image_url": "https://m.media-amazon.com/images/I/61ykzqXFyfL._SL1000_.jpg"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 22,
+  "fields": {
+    "category": 5,
+    "name": "Colgate Strong Teeth Anticavity Toothpaste",
+    "description": "Fights Cavities, Strengthens Teeth.",
+    "product_type": "packed",
+    "price": "100.00",
+    "d_unit": "150grams",
+    "image_url": "https://cdn.grofers.com/cdn-cgi/image/f=auto,fit=scale-down,q=85,metadata=none,w=120,h=120/da/cms-assets/cms/product/211d2c2d-d494-4d8d-9e0c-d5a38393865d.jpg?ts=1741174486"
+  }
+},
+{
+  "model": "mktapp.product",
+  "pk": 23,
+  "fields": {
+    "category": 5,
+    "name": "Boost Energy & Nutrition Drink Refill",
+    "description": "Instant Energy Drink for Strength.",
+    "product_type": "packed",
+    "price": "300.00",
+    "d_unit": "500grams",
+    "image_url": "https://m.media-amazon.com/images/I/612KrcquQ0L._SL1000_.jpg"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add log entry",
+    "content_type": [
+      "admin",
+      "logentry"
+    ],
+    "codename": "add_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change log entry",
+    "content_type": [
+      "admin",
+      "logentry"
+    ],
+    "codename": "change_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete log entry",
+    "content_type": [
+      "admin",
+      "logentry"
+    ],
+    "codename": "delete_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view log entry",
+    "content_type": [
+      "admin",
+      "logentry"
+    ],
+    "codename": "view_logentry"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add permission",
+    "content_type": [
+      "auth",
+      "permission"
+    ],
+    "codename": "add_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change permission",
+    "content_type": [
+      "auth",
+      "permission"
+    ],
+    "codename": "change_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete permission",
+    "content_type": [
+      "auth",
+      "permission"
+    ],
+    "codename": "delete_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view permission",
+    "content_type": [
+      "auth",
+      "permission"
+    ],
+    "codename": "view_permission"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add group",
+    "content_type": [
+      "auth",
+      "group"
+    ],
+    "codename": "add_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change group",
+    "content_type": [
+      "auth",
+      "group"
+    ],
+    "codename": "change_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete group",
+    "content_type": [
+      "auth",
+      "group"
+    ],
+    "codename": "delete_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view group",
+    "content_type": [
+      "auth",
+      "group"
+    ],
+    "codename": "view_group"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add user",
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "codename": "add_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change user",
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "codename": "change_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete user",
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "codename": "delete_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view user",
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "codename": "view_user"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add content type",
+    "content_type": [
+      "contenttypes",
+      "contenttype"
+    ],
+    "codename": "add_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change content type",
+    "content_type": [
+      "contenttypes",
+      "contenttype"
+    ],
+    "codename": "change_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete content type",
+    "content_type": [
+      "contenttypes",
+      "contenttype"
+    ],
+    "codename": "delete_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view content type",
+    "content_type": [
+      "contenttypes",
+      "contenttype"
+    ],
+    "codename": "view_contenttype"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add session",
+    "content_type": [
+      "sessions",
+      "session"
+    ],
+    "codename": "add_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change session",
+    "content_type": [
+      "sessions",
+      "session"
+    ],
+    "codename": "change_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete session",
+    "content_type": [
+      "sessions",
+      "session"
+    ],
+    "codename": "delete_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view session",
+    "content_type": [
+      "sessions",
+      "session"
+    ],
+    "codename": "view_session"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add useradd",
+    "content_type": [
+      "mktapp",
+      "useradd"
+    ],
+    "codename": "add_useradd"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change useradd",
+    "content_type": [
+      "mktapp",
+      "useradd"
+    ],
+    "codename": "change_useradd"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete useradd",
+    "content_type": [
+      "mktapp",
+      "useradd"
+    ],
+    "codename": "delete_useradd"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view useradd",
+    "content_type": [
+      "mktapp",
+      "useradd"
+    ],
+    "codename": "view_useradd"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add category",
+    "content_type": [
+      "mktapp",
+      "category"
+    ],
+    "codename": "add_category"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change category",
+    "content_type": [
+      "mktapp",
+      "category"
+    ],
+    "codename": "change_category"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete category",
+    "content_type": [
+      "mktapp",
+      "category"
+    ],
+    "codename": "delete_category"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view category",
+    "content_type": [
+      "mktapp",
+      "category"
+    ],
+    "codename": "view_category"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add product",
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "codename": "add_product"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change product",
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "codename": "change_product"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete product",
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "codename": "delete_product"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view product",
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "codename": "view_product"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add contact",
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "codename": "add_contact"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change contact",
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "codename": "change_contact"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete contact",
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "codename": "delete_contact"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view contact",
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "codename": "view_contact"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can add cart item",
+    "content_type": [
+      "mktapp",
+      "cartitem"
+    ],
+    "codename": "add_cartitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can change cart item",
+    "content_type": [
+      "mktapp",
+      "cartitem"
+    ],
+    "codename": "change_cartitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can delete cart item",
+    "content_type": [
+      "mktapp",
+      "cartitem"
+    ],
+    "codename": "delete_cartitem"
+  }
+},
+{
+  "model": "auth.permission",
+  "fields": {
+    "name": "Can view cart item",
+    "content_type": [
+      "mktapp",
+      "cartitem"
+    ],
+    "codename": "view_cartitem"
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$738kDjI46UNVN5fLaRxx9t$ZYcfMKij29XiwjzwpU6u2cWibRl85AAfSAuT6NMW5sk=",
+    "last_login": "2025-08-28T11:59:08.142Z",
+    "is_superuser": true,
+    "username": "BellamSrikar",
+    "first_name": "",
+    "last_name": "",
+    "email": "gurusrikar46@gmail.com",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2025-04-05T13:50:44.062Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$870000$TjTrto8td8ZMwxVAAQu3CP$ItBuevT0lbKBMqXayUQJzuftV12z49LR0W8So/YbCGM=",
+    "last_login": "2025-05-02T14:54:44.787Z",
+    "is_superuser": false,
+    "username": "Bhas",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-05-02T14:53:09.427Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "fields": {
+    "password": "pbkdf2_sha256$870000$enyH8wRWB45twmuziAIA4J$bo90sZkxOiFXBHEn274lrP+dCAQZNtq9n7KLmazvdVc=",
+    "last_login": "2025-08-13T11:09:29.112Z",
+    "is_superuser": false,
+    "username": "sri",
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2025-08-13T11:09:13.216Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "mktapp.useradd",
+  "pk": 1,
+  "fields": {
+    "user": [
+      "Bhas"
+    ],
+    "Phonenumber": 9440584794
+  }
+},
+{
+  "model": "mktapp.useradd",
+  "pk": 2,
+  "fields": {
+    "user": [
+      "BellamSrikar"
+    ],
+    "Phonenumber": 8919557813
+  }
+},
+{
+  "model": "mktapp.cartitem",
+  "pk": 125,
+  "fields": {
+    "user": [
+      "Bhas"
+    ],
+    "product": 3,
+    "quantity": 0.5,
+    "unit": "kg"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 1,
+  "fields": {
+    "action_time": "2025-04-05T13:52:43.707Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "object_id": "1",
+    "object_repr": "Bellam",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 2,
+  "fields": {
+    "action_time": "2025-04-05T13:57:38.663Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "category"
+    ],
+    "object_id": "1",
+    "object_repr": "Fruits & Vegetables",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 3,
+  "fields": {
+    "action_time": "2025-04-05T13:57:55.840Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "category"
+    ],
+    "object_id": "2",
+    "object_repr": "Dairy & Beverages",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 4,
+  "fields": {
+    "action_time": "2025-04-05T13:58:06.617Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "category"
+    ],
+    "object_id": "3",
+    "object_repr": "Sugar & Salt",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 5,
+  "fields": {
+    "action_time": "2025-04-05T13:58:15.390Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "category"
+    ],
+    "object_id": "4",
+    "object_repr": "Grains & Staples",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 6,
+  "fields": {
+    "action_time": "2025-04-05T13:58:20.674Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "category"
+    ],
+    "object_id": "5",
+    "object_repr": "Other Essentials",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 7,
+  "fields": {
+    "action_time": "2025-04-05T14:07:34.574Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "7",
+    "object_repr": "Curd",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Unit\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 8,
+  "fields": {
+    "action_time": "2025-04-06T06:59:01.631Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "4",
+    "object_repr": "Bananas",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Price\", \"Unit\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 9,
+  "fields": {
+    "action_time": "2025-04-06T07:20:33.212Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "17",
+    "object_repr": "Aashirvaad Whole Wheat Atta",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Unit\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 10,
+  "fields": {
+    "action_time": "2025-04-06T08:56:09.228Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "1",
+    "object_repr": "Potatoes (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Product type\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 11,
+  "fields": {
+    "action_time": "2025-04-06T08:56:20.537Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "2",
+    "object_repr": "Onions (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Product type\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 12,
+  "fields": {
+    "action_time": "2025-04-06T08:56:30.130Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "3",
+    "object_repr": "Tomatoes (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Product type\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 13,
+  "fields": {
+    "action_time": "2025-04-06T08:56:44.071Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "4",
+    "object_repr": "Bananas (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Product type\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 14,
+  "fields": {
+    "action_time": "2025-04-06T08:56:51.793Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "5",
+    "object_repr": "Apples (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Product type\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 15,
+  "fields": {
+    "action_time": "2025-04-06T09:31:10.935Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "6",
+    "object_repr": "Milk (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 16,
+  "fields": {
+    "action_time": "2025-04-06T09:32:31.043Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "7",
+    "object_repr": "Curd (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 17,
+  "fields": {
+    "action_time": "2025-04-06T09:33:29.876Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "2",
+    "object_repr": "Onions (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 18,
+  "fields": {
+    "action_time": "2025-04-06T09:34:25.974Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "5",
+    "object_repr": "Apples (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 19,
+  "fields": {
+    "action_time": "2025-04-06T09:35:39.005Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "4",
+    "object_repr": "Bananas (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 20,
+  "fields": {
+    "action_time": "2025-04-06T09:39:23.817Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "1",
+    "object_repr": "Potatoes (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 21,
+  "fields": {
+    "action_time": "2025-04-06T09:39:53.307Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "2",
+    "object_repr": "Onions (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 22,
+  "fields": {
+    "action_time": "2025-04-06T09:40:12.369Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "3",
+    "object_repr": "Tomatoes (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 23,
+  "fields": {
+    "action_time": "2025-04-06T09:40:28.189Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "4",
+    "object_repr": "Bananas (Unpacked (kg))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 24,
+  "fields": {
+    "action_time": "2025-04-06T09:41:08.917Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "6",
+    "object_repr": "Milk (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 25,
+  "fields": {
+    "action_time": "2025-04-06T09:41:21.048Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "7",
+    "object_repr": "Curd (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 26,
+  "fields": {
+    "action_time": "2025-04-06T09:41:44.747Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "8",
+    "object_repr": "Cheese (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 27,
+  "fields": {
+    "action_time": "2025-04-06T09:42:13.858Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "9",
+    "object_repr": "Amul Ghee (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 28,
+  "fields": {
+    "action_time": "2025-04-06T09:42:45.170Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "10",
+    "object_repr": "Paneer (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 29,
+  "fields": {
+    "action_time": "2025-04-06T09:43:15.961Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "11",
+    "object_repr": "White Label Sugar (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 30,
+  "fields": {
+    "action_time": "2025-04-06T09:43:33.373Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "12",
+    "object_repr": "Tata Table Salt (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 31,
+  "fields": {
+    "action_time": "2025-04-06T09:43:54.113Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "13",
+    "object_repr": "Tata Rock Salt (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 32,
+  "fields": {
+    "action_time": "2025-04-06T09:44:19.414Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "14",
+    "object_repr": "India Gate Basmati Rice Dubar (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 33,
+  "fields": {
+    "action_time": "2025-04-06T09:44:34.001Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "15",
+    "object_repr": "Daawat Rozana Gold Basmati Rice (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 34,
+  "fields": {
+    "action_time": "2025-04-06T09:45:11.560Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "16",
+    "object_repr": "Good Life Boiled Kolam Rice (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 35,
+  "fields": {
+    "action_time": "2025-04-06T09:45:35.332Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "17",
+    "object_repr": "Aashirvaad Whole Wheat Atta (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 36,
+  "fields": {
+    "action_time": "2025-04-06T09:45:50.405Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "18",
+    "object_repr": "Aashirvaad Atta with Multigrains (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 37,
+  "fields": {
+    "action_time": "2025-04-06T09:46:52.428Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "19",
+    "object_repr": "Fortune Rice Bran Health Oil (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 38,
+  "fields": {
+    "action_time": "2025-04-06T09:47:20.185Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "20",
+    "object_repr": "BRU Green Label Filter Coffee Powder (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 39,
+  "fields": {
+    "action_time": "2025-04-06T09:48:01.522Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "21",
+    "object_repr": "Red Label Brooke Bond Natural Care Tea (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 40,
+  "fields": {
+    "action_time": "2025-04-06T09:48:16.471Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "22",
+    "object_repr": "Colgate Strong Teeth Anticavity Toothpaste (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 41,
+  "fields": {
+    "action_time": "2025-04-06T09:48:45.275Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "23",
+    "object_repr": "Boost Energy & Nutrition Drink Refill (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Description\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 42,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "17",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 43,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "16",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 44,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "15",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 45,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "14",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 46,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "13",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 47,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "12",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 48,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "11",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 49,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "10",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 50,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "9",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 51,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "8",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 52,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "7",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 53,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "6",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 54,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "5",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 55,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "4",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 56,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "3",
+    "object_repr": "  - ",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 57,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "2",
+    "object_repr": "sri sri - good review",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 58,
+  "fields": {
+    "action_time": "2025-04-28T08:46:49.562Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "contact"
+    ],
+    "object_id": "1",
+    "object_repr": "sri b - good review",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 59,
+  "fields": {
+    "action_time": "2025-05-02T14:59:26.873Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "auth",
+      "user"
+    ],
+    "object_id": "3",
+    "object_repr": "Bsb",
+    "action_flag": 3,
+    "change_message": ""
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 60,
+  "fields": {
+    "action_time": "2025-05-02T15:03:01.987Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "useradd"
+    ],
+    "object_id": "2",
+    "object_repr": "BellamSrikar (8919557813)",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 61,
+  "fields": {
+    "action_time": "2025-05-02T15:03:04.014Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "useradd"
+    ],
+    "object_id": "2",
+    "object_repr": "BellamSrikar (8919557813)",
+    "action_flag": 2,
+    "change_message": "[]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 62,
+  "fields": {
+    "action_time": "2025-07-18T06:47:27.308Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "9",
+    "object_repr": "Amul Ghee (Packed (pcs))",
+    "action_flag": 2,
+    "change_message": "[{\"changed\": {\"fields\": [\"Image url\"]}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 63,
+  "fields": {
+    "action_time": "2025-08-25T07:18:24.163Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "24",
+    "object_repr": "hi (Packed (pcs))",
+    "action_flag": 1,
+    "change_message": "[{\"added\": {}}]"
+  }
+},
+{
+  "model": "admin.logentry",
+  "pk": 64,
+  "fields": {
+    "action_time": "2025-08-25T07:19:07.761Z",
+    "user": [
+      "BellamSrikar"
+    ],
+    "content_type": [
+      "mktapp",
+      "product"
+    ],
+    "object_id": "24",
+    "object_repr": "hi (Packed (pcs))",
+    "action_flag": 3,
+    "change_message": ""
+  }
+}
+]

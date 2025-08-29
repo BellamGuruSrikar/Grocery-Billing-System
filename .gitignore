@@ -1,0 +1,9 @@
+# SQLite databases
+db.sqlite3
+*.sqlite3
+*.sqlite
+*.db
+
+# Ignore Python cache files
+__pycache__/
+*.pyc
